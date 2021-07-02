@@ -7,7 +7,7 @@ The things i want to turn clear by writing this is:
 
 ### How to use the plugin
 
-While i don't create the whole *1.0* version, i added at least a simple way
+While the whole *1.0* version isn't finished, i added at least a simple way
 for you to interact with its functionalities. 
 
 So, in the admin page, generated when you installed the plugin, you'll have one form with three fields. Those stands for:
